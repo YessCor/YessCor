@@ -1,82 +1,81 @@
 <div align="center">
 
-# 👋 Hola, soy Yessid Cordero
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=220&section=header&text=Yessid%20Cordero&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Productos%20Web%20y%20M%C3%B3viles&descAlignY=60&descSize=18" alt="Banner de Yessid Cordero" />
 
-### Full-Stack Developer • Productos Web y Móviles
+### Construyo productos digitales útiles, atractivos y listos para crecer.
 
-[![Email](https://img.shields.io/badge/Email-yesidcordero1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yesidcordero1@gmail.com)
+Creo experiencias web y móviles con foco en la experiencia de usuario, la escalabilidad y las necesidades reales del negocio.
+
+[![Email](https://img.shields.io/badge/Email-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yesidcordero1@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-YessCor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YessCor)
-[![Portfolio](https://img.shields.io/badge/Portafolio-Ver%20sitio-0366d6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YessCor/PortafolioYess)
+[![Portafolio](https://img.shields.io/badge/Portafolio-Explorar-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/YessCor/PortafolioYess)
 
 </div>
 
 ---
 
-## ✨ Resumen
+## 👨‍💻 Sobre mí
 
-Desarrollo de productos digitales (web y móvil) con foco en experiencia de usuario, escalabilidad y soluciones de negocio. Trabajo con startups y clientes en proyectos privados y públicos.
+Soy desarrollador **Full-Stack** y trabajo en productos digitales para web y móvil, desde la idea y la experiencia de usuario hasta la implementación. Colaboro con startups y clientes en proyectos públicos y privados.
 
----
+- 🌐 Desarrollo de aplicaciones web y SaaS.
+- 📱 Experiencias móviles y aplicaciones multiplataforma.
+- 🧩 Soluciones enfocadas en resolver necesidades de negocio.
 
-## 🛠️ Stack (resumen)
+## 🧰 Tecnologías
 
-React • Next.js • TypeScript • Node.js • Python • PostgreSQL • Supabase • Neon • Flutter • Kotlin • Vercel • Railway
-
----
+| Área | Tecnologías |
+| --- | --- |
+| **Frontend** | React · Next.js · TypeScript |
+| **Backend** | Node.js · Python |
+| **Datos** | PostgreSQL · Supabase · Neon |
+| **Móvil** | Flutter · Kotlin |
+| **Despliegue** | Vercel · Railway |
 
 ## 🚀 Proyectos destacados
 
-He organizado los repositorios públicos por categoría. Los proyectos privados se listan como confidenciales sin enlace.
+Una selección de proyectos públicos, organizados por área. Algunos trabajos para clientes son privados y no incluyen enlaces públicos.
 
-### Web y SaaS
+### 🌐 Web y SaaS
 
-- GestEmp — SaaS empresarial (Next.js + Supabase) — [Ver](https://github.com/YessCor/GestEmp)
-- Inmobiliaria — Plataforma de gestión inmobiliaria (Next.js + Neon) — [Ver](https://github.com/YessCor/Inmobiliaria)
-- YessMer — Plataforma / producto digital — [Ver](https://github.com/YessCor/YessMer)
-- CC_JR — Aplicación / producto digital — [Ver](https://github.com/YessCor/CC_JR)
+| Proyecto | Descripción |
+| --- | --- |
+| [**GestEmp**](https://github.com/YessCor/GestEmp) | SaaS empresarial · Next.js y Supabase |
+| [**Inmobiliaria**](https://github.com/YessCor/Inmobiliaria) | Plataforma de gestión inmobiliaria · Next.js y Neon |
+| [**YessMer**](https://github.com/YessCor/YessMer) | Plataforma / producto digital |
+| [**CC_JR**](https://github.com/YessCor/CC_JR) | Aplicación / producto digital |
 
-### Móvil
+### 📱 Móvil
 
-- FitnessApp — App de fitness (Expo / React Native) — [Ver](https://github.com/YessCor/FitnessApp)
-- CoolTrack-Pro — Gestión de servicios HVAC (roles y workflows) — [Ver](https://github.com/YessCor/CoolTrack-Pro)
-- CoolTrackKotlin — App móvil en Kotlin — [Ver](https://github.com/YessCor/CoolTrackKotlin)
+| Proyecto | Descripción |
+| --- | --- |
+| [**FitnessApp**](https://github.com/YessCor/FitnessApp) | Aplicación de fitness · Expo / React Native |
+| [**CoolTrack-Pro**](https://github.com/YessCor/CoolTrack-Pro) | Gestión de servicios HVAC con roles y workflows |
+| [**CoolTrackKotlin**](https://github.com/YessCor/CoolTrackKotlin) | Aplicación móvil en Kotlin |
 
-### Data & ML
+### 📊 Datos y analítica
 
-- HealthETL — Procesos ETL y analítica — [Ver](https://github.com/YessCor/HealthETL)
-- EduPredict — Predicciones y analítica educativa — [Ver](https://github.com/YessCor/EduPredict)
-- DebtFlow — Gestión y seguimiento financiero — [Ver](https://github.com/YessCor/DebtFlow)
+| Proyecto | Descripción |
+| --- | --- |
+| [**HealthETL**](https://github.com/YessCor/HealthETL) | Procesos ETL y analítica |
+| [**EduPredict**](https://github.com/YessCor/EduPredict) | Predicciones y analítica educativa |
+| [**DebtFlow**](https://github.com/YessCor/DebtFlow) | Gestión y seguimiento financiero |
 
-### Utilidades y productividad
+### 🧩 Productividad
 
-- gestor-de-tiempo — Herramienta de productividad (🔒 Confidencial — sin enlace público)
-- gestordetareas-sencillo — Versión pública / demo — [Ver](https://github.com/YessCor/gestordetareas-sencillo)
+| Proyecto | Descripción |
+| --- | --- |
+| [**gestordetareas-sencillo**](https://github.com/YessCor/gestordetareas-sencillo) | Herramienta pública de gestión de tareas |
+| **gestor-de-tiempo** 🔒 | Proyecto confidencial · sin enlace público |
 
-### Proyectos privados
+## 🤝 ¿Tienes un proyecto en mente?
 
-🔒 Proyectos internos y trabajos para clientes — no disponibles públicamente. Si necesitas acceso a alguno, contáctame por email para coordinar permisos.
-
----
-
-## 🎯 Mejoras visuales aplicadas
-
-- Cabecera con botones (email, GitHub, portafolio)
-- Listado de proyectos limpio y categorizado
-- Eliminados los repositorios: YessCor, Brand, Cooltrack_Flutter, SistemaDeSeguridad de la lista pública
-- gestor-de-tiempo aparece como privado (sin enlace), otros repositorios públicos mantienen su enlace "Ver"
-
----
-
-## 📌 Nota / siguiente paso
-
-Si quieres, puedo transformar la sección de proyectos en una cuadrícula con imágenes (capturas) y badges por proyecto, o crear una versión corta para recruiters.
-
----
+Estoy abierto a conversar sobre productos web y móviles, colaboraciones y soluciones digitales. [Escríbeme por email](mailto:yesidcordero1@gmail.com).
 
 <div align="center">
 
-**⭐ Gracias por visitar mi perfil.**
+---
 
-Hecho con ❤️ por Yessid Cordero
+**Gracias por visitar mi perfil** · Hecho con ❤️ por Yessid Cordero
 
 </div>
